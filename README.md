@@ -1,1 +1,1 @@
-straight code steal from libvgm+vgmplay and vibecodded the dll exporting with human intervention(so not vibecodded anymore)
+Literally code steal of libvgm with build outputs for unity cross compatible btw

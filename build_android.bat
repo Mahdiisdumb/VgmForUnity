@@ -15,7 +15,10 @@ cmake -S . -B build/android-arm64 ^
     -DCMAKE_TOOLCHAIN_FILE="%ANDROID_NDK%\build\cmake\android.toolchain.cmake" ^
     -DANDROID_ABI=arm64-v8a ^
     -DANDROID_PLATFORM=android-24 ^
-    -DCMAKE_BUILD_TYPE=Release
+    -DCMAKE_ANDROID_STL_TYPE=c++_shared ^
+    -DCMAKE_BUILD_TYPE=Release ^
+    -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON ^
+    -DCMAKE_SHARED_LINKER_FLAGS="-Wl,-z,max-page-size=16384"
 
 if errorlevel 1 exit /b 1
 
