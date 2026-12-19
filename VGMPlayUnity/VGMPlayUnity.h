@@ -8,6 +8,8 @@
     #else
         #define VGM_API __declspec(dllimport)
     #endif
+#elif defined(__GNUC__) || defined(__clang__)
+    #define VGM_API __attribute__((visibility("default")))
 #else
     #define VGM_API
 #endif
